@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang ="pt-br">
+
+    <head charset = "UTF-8">
+        <title>Calculadora</title>
+        <link rel="stylesheet" href="calculadora.css">
+    </head>
+
+    <body>
+        <div class="calculadora">
+            <input type="text" id="visor" readonly>
+
+            <div class="botoes">
+
+                <button class="auxiliares" onclick="deletar()">DEL</button>
+                <button class="auxiliares" onclick="apagar()">C</button>
+                <button class="operacao" onclick="dividir()">/</button>
+                <button class="operacao" onclick="multiplicar()">*</button>
+
+                <button class="numeros" onclick="inserir('7')">7</button>
+                <button class="numeros" onclick="inserir('8')">8</button>
+                <button class="numeros" onclick="inserir('9')">9</button>
+                <button class="operacao" onclick="subtrair()">-</button>
+
+                <button class="numeros" onclick="inserir('4')">4</button>
+                <button class="numeros" onclick="inserir('5')">5</button>
+                <button class="numeros" onclick="inserir('6')">6</button>
+                <button class="operacao" onclick="somar()">+</button>
+
+                <button class="numeros" onclick="inserir('1')">1</button>
+                <button class="numeros" onclick="inserir('2')">2</button>
+                <button class="numeros" onclick="inserir('3')">3</button>
+                <button class="operacao" id="botao_longo_vertical"   onclick="calcular()">=</button>
+
+                <button class="numeros" id="botao_longo_horizontal" onclick="inserir('0')">0</button>
+                <button class="auxiliares" onclick="inserirPonto('.')">.</button>
+            </div>
+        </div>
+
+        <script src="calculadora.js"></script>
+    </body>
+</html>
